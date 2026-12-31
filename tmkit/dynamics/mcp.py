@@ -174,7 +174,7 @@ if __name__ == "__main__":
     CASES = {"2kpe": ("A04ZV", 2278, 70, 98), "1afo": ("A04JR", 2576, 62, 101)}
     TAIL_NAMES = {f"C{i}{side}" for i in range(1, 5) for side in "AB"}
 
-    pdb_id = "2kpe"          # Use "1afo" for the other case. Its first run requires internet access.
+    pdb_id = "2kpe" # Use "1afo" for the other case. Its first run requires internet access.
     work_dir = Path(__file__).resolve().parent
     cutoff_A = 6.0
     example_chain = "A"
